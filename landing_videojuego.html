@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>WordQuest – Videojuego Educativo Inclusivo</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="styles.css"/>
+<link rel="stylesheet" href="animations.css"/>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <a class="nav-logo" href="#">Aventura<span>en ingles</span> 🎮</a>
+  <ul class="nav-links">
+    <li><a href="#problema">El problema</a></li>
+    <li><a href="#galeria">Personajes</a></li>
+    <li><a href="#testimonios">Testimonios</a></li>
+    <li><a href="#respaldo">Respaldo</a></li>
+  </ul>
+  <a href="#cta" class="btn-nav">¡Acceder al juego!</a>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-shapes">
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+    <div class="shape shape-5"></div>
+  </div>
+  <div class="hero-content">
+    <div class="badge"><span class="badge-dot"></span> Plataforma web inclusiva · 2026</div>
+    <h1>
+      Aprende inglés<br/>
+      <span class="highlight">jugando</span>, sin<br/>
+      <em>límites ni barreras</em>
+    </h1>
+    <p class="hero-desc">
+      Videojuego educativo diseñado especialmente para niños con TDAH y dificultades de aprendizaje. 
+      Actividades interactivas, recompensas y niveles progresivos que hacen del inglés una aventura.
+    </p>
+    <div class="hero-ctas">
+      <a href="#galeria" class="btn-primary">🕹️ Ver demostración</a>
+      <a href="#solucion" class="btn-secondary">Conocer más</a>
+    </div>
+    <div style="margin-top: 24px;">
+      <a href="Login.html" class="btn-login">✨ Inicia sesión o regístrate</a>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-chibi-bg"></div>
+    <div class="hero-showcase">
+      <div class="showcase-item reveal-slide">
+        <div class="showcase-header">🎮 MUNDO DE AVENTURA</div>
+        <img src="image/Aventuras de fantasía en chibi.png" alt="Aventuras de fantasía en chibi" class="showcase-image-img" style="width: 100%; height: 200px; object-fit: cover; border-radius: 0 0 12px 12px;">
+      </div>
+      <div class="showcase-stats">
+        <div class="stat-badge">
+          <span class="stat-big">5+</span>
+          <span class="stat-label">Módulos</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-big">100%</span>
+          <span class="stat-label">WCAG</span>
+        </div>
+        <div class="stat-badge">
+          <span class="stat-big">0</span>
+          <span class="stat-label">Costos</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section id="problema">
+  <div class="reveal">
+    <div class="section-tag">El problema</div>
+    <h2 class="section-title">El sistema educativo deja atrás a muchos niños</h2>
+    <p class="section-sub">Millones de niños con TDAH y dificultades de aprendizaje no cuentan con herramientas educativas adaptadas a sus necesidades reales.</p>
+  </div>
+  <div class="stats-grid reveal">
+    <div class="stat-card">
+      <div class="stat-card-num" style="color:#FFD166">5.29%</div>
+      <div class="stat-card-label">de niños en el mundo tienen TDAH, según la OMS</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-num" style="color:#FF9A9A">5–10%</div>
+      <div class="stat-card-label">de menores en Colombia presentan diagnóstico de TDAH (INC)</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-num" style="color:#4CC9F0">1 de 20</div>
+      <div class="stat-card-label">estudiantes en el salón podría tener TDAH sin apoyo específico</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-card-num" style="color:#06D6A0">0</div>
+      <div class="stat-card-label">adaptaciones curriculares en muchas aulas colombianas</div>
+    </div>
+  </div>
+  <div class="problem-list reveal">
+    <div class="problem-item">
+      <div class="problem-icon">📚</div>
+      <div>
+        <h4>Metodologías tradicionales</h4>
+        <p>Los docentes aplican las mismas estrategias para todos sin ajustes diferenciados para estudiantes con TDAH.</p>
+      </div>
+    </div>
+    <div class="problem-item">
+      <div class="problem-icon">💻</div>
+      <div>
+        <h4>Falta de herramientas digitales inclusivas</h4>
+        <p>Las plataformas existentes carecen de adaptaciones para perfiles neurodiversos y lineamientos de accesibilidad.</p>
+      </div>
+    </div>
+    <div class="problem-item">
+      <div class="problem-icon">😔</div>
+      <div>
+        <h4>Impacto emocional y social</h4>
+        <p>Baja autoestima, exclusión en el aula, frustración familiar y deterioro del rendimiento académico.</p>
+      </div>
+    </div>
+    <div class="problem-item">
+      <div class="problem-icon">🏫</div>
+      <div>
+        <h4>Contextos vulnerables sin recursos</h4>
+        <p>En entornos de bajo costo, las herramientas existentes son inaccesibles técnica y económicamente.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOLUCIÓN -->
+<section id="solucion">
+  <div class="solution-grid">
+    <div>
+      <div class="section-tag reveal">Nuestra solución</div>
+      <h2 class="section-title reveal">Un videojuego diseñado desde la inclusión</h2>
+      <p class="section-sub reveal">EnglishQuest integra gamificación, neuroeducación y diseño universal para que cada niño aprenda inglés a su propio ritmo.</p>
+      <div class="solution-features reveal">
+        <div class="feat-item">
+          <div class="feat-icon" style="background:rgba(91,79,207,0.1)">🎯</div>
+          <div>
+            <h4>Gamificación pedagógica</h4>
+            <p>Recompensas, niveles progresivos y desafíos que mantienen la motivación y la atención sostenida.</p>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="background:rgba(6,214,160,0.1)">🎨</div>
+          <div>
+            <h4>Aprendizaje multisensorial</h4>
+            <p>Actividades visuales, auditivas y cinéticas que se adaptan a diferentes estilos de aprendizaje.</p>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="background:rgba(255,107,107,0.1)">⚡</div>
+          <div>
+            <h4>Retroalimentación inmediata</h4>
+            <p>El sistema responde al instante, reduciendo la ansiedad ante el error y fomentando la autonomía.</p>
+          </div>
+        </div>
+        <div class="feat-item">
+          <div class="feat-icon" style="background:rgba(76,201,240,0.1)">🌐</div>
+          <div>
+            <h4>Plataforma web multiplataforma</h4>
+            <p>Accesible desde cualquier dispositivo con navegador, sin instalaciones ni costos adicionales.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="solution-visual reveal">
+      <h3>Tecnología al servicio de la inclusión</h3>
+      <div class="tech-tags">
+        <span class="tech-tag">HTML5 / CSS3</span>
+        <span class="tech-tag">JavaScript</span>
+        <span class="tech-tag">Plataforma Web</span>
+        <span class="tech-tag">Metodología SCRUM</span>
+        <span class="tech-tag">Diseño UX inclusivo</span>
+        <span class="tech-tag">Base de datos</span>
+        <span class="tech-tag">Multiplataforma</span>
+        <span class="tech-tag">Bajo costo</span>
+      </div>
+      <div class="wcag-badge">
+        <span>✅</span>
+        <p>Cumple con los lineamientos WCAG (Web Content Accessibility Guidelines) para accesibilidad digital</p>
+      </div>
+      <div style="margin-top:20px;background:rgba(255,255,255,0.1);border-radius:var(--radius-sm);padding:16px;border:1px solid rgba(255,255,255,0.15);">
+        <p style="font-size:0.82rem;opacity:0.8;line-height:1.6;">📐 Desarrollado con <strong>Scrum adaptado</strong> al contexto educativo, con validación de docentes, especialistas y niños del público objetivo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALERÍA VISUAL -->
+<section id="galeria" class="gallery-section">
+  <div style="text-align:center">
+    <div class="section-tag reveal">Personajes Mágicos</div>
+    <h2 class="section-title reveal">Conoce a tus compañeros de aventura</h2>
+    <p class="section-sub reveal" style="margin:0 auto 48px">Personajes diseñados con inclusión para que cada niño se sienta representado y motivado en su viaje de aprendizaje.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <img src="image/Aventuras de fantasía en chibi.png" alt="Aventuras de fantasia en chibi" class="gallery-image-img" style="width: 100%; height: 160px; object-fit: cover;">
+      <h3>✨ Tu Aventura Comienza</h3>
+      <p>Bienvenida al mundo mágico de EnglishQuest</p>
+    </div>
+    <div class="gallery-item">
+      <img src="image/Chica mágica con corazón brillante.png" alt="Chica mágica con corazón" class="gallery-image-img" style="width: 100%; height: 160px; object-fit: cover;">
+      <h3>💖 Guardiana del Corazón</h3>
+      <p>Te apoya cuando necesitas ánimo y motivación</p>
+    </div>
+    <div class="gallery-item">
+      <img src="image/Chica mágica de cabellera rosa.png" alt="Chica mágica de cabellera rosa" class="gallery-image-img" style="width: 100%; height: 160px; object-fit: cover;">
+      <h3>🌸 Maga Rosada</h3>
+      <p>Maestra de hechizos y palabras mágicas</p>
+    </div>
+    <div class="gallery-item">
+      <img src="image/chico fuego.png" alt="Chico fuego" class="gallery-image-img" style="width: 100%; height: 160px; object-fit: cover;">
+      <h3>🔥 Guerrero de Fuego</h3>
+      <p>Te desafía a superar tus límites cada día</p>
+    </div>
+    <div class="gallery-item">
+      <img src="image/chico zafiro.png" alt="Chico zafiro" class="gallery-image-img" style="width: 100%; height: 160px; object-fit: cover;">
+      <h3>💎 Príncipe Zafiro</h3>
+      <p>Guardián de recompensas y tesoros valiosos</p>
+    </div>
+  </div>
+</section>
+
+<!-- CARACTERÍSTICAS -->
+<section id="caracteristicas">
+  <div style="text-align:center">
+    <div class="section-tag reveal">Funcionalidades</div>
+    <h2 class="section-title reveal">Características principales</h2>
+    <p class="section-sub reveal" style="margin:0 auto 48px">8 características clave diseñadas para el aprendizaje inclusivo.</p>
+  </div>
+  <div class="features-grid reveal">
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(91,79,207,0.1)">🏆</div>
+      <h3>Sistema de recompensas</h3>
+      <p>Medallas, estrellas y trofeos que celebran cada logro y mantienen la motivación intrínseca activa.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(6,214,160,0.1)">📊</div>
+      <h3>Niveles progresivos</h3>
+      <p>El juego se adapta automáticamente al ritmo y nivel de cada estudiante, evitando la frustración.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(255,209,102,0.15)">🗣️</div>
+      <h3>Actividades de inglés</h3>
+      <p>Vocabulario, pronunciación, listening y lectura a través de mini-juegos interactivos y narrativa.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(255,107,107,0.1)">🎭</div>
+      <h3>Narrativa inmersiva</h3>
+      <p>Un personaje guía que acompaña al niño en una aventura educativa con historia y contexto.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(76,201,240,0.1)">📱</div>
+      <h3>Interfaz accesible</h3>
+      <p>Tipografía grande, alto contraste, iconos claros y navegación simple adaptada a WCAG.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(124,110,232,0.1)">📈</div>
+      <h3>Seguimiento de progreso</h3>
+      <p>Panel para docentes y familias que muestra avances, dificultades y áreas de mejora en tiempo real.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(255,159,67,0.1)">🔊</div>
+      <h3>Estimulación multisensorial</h3>
+      <p>Sonidos, animaciones y respuestas táctiles que refuerzan el aprendizaje por múltiples canales.</p>
+    </div>
+    <div class="feature-card">
+      <div class="fc-icon" style="background:rgba(6,214,160,0.1)">🌿</div>
+      <h3>Sostenible y ecológico</h3>
+      <p>Digital 100%, reduce el uso de papel y materiales físicos, alineado con los ODS.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIOS -->
+<section id="testimonios" class="testimonials-section">
+  <div style="text-align:center">
+    <div class="section-tag reveal">Impacto Real</div>
+    <h2 class="section-title reveal">Lo que dicen los educadores</h2>
+    <p class="section-sub reveal" style="margin:0 auto 48px">Testimonios de docentes y especialistas que validaron EnglishQuest.</p>
+  </div>
+  <div class="testimonials-grid reveal">
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-text">"Una herramienta transformadora. Mis estudiantes con TDAH muestran mayor concentración y entusiasmo."</p>
+      <div class="testimonial-author">
+        <span class="author-emoji">👩‍🏫</span>
+        <div>
+          <strong>Dra. María Rodríguez</strong>
+          <span>Especialista en Neuroeducación</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-text">"Accesible, inclusivo y pedagógicamente sólido. Exactamente lo que necesitábamos."</p>
+      <div class="testimonial-author">
+        <span class="author-emoji">🏫</span>
+        <div>
+          <strong>Prof. Carlos González</strong>
+          <span>Docente de Inglés - Cali</span>
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-card">
+      <div class="testimonial-stars">⭐⭐⭐⭐⭐</div>
+      <p class="testimonial-text">"Mi hijo finalmente disfruta aprender inglés. Es un cambio visible en su actitud."</p>
+      <div class="testimonial-author">
+        <span class="author-emoji">👨‍👩‍👦</span>
+        <div>
+          <strong>Familia Jiménez</strong>
+          <span>Padres de estudiante con TDAH</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section id="beneficios">
+  <div class="section-tag reveal">Beneficios</div>
+  <h2 class="section-title reveal">Una herramienta para toda la comunidad educativa</h2>
+  <p class="section-sub reveal">EnglishQuest beneficia directamente a tres actores clave del proceso de aprendizaje.</p>
+  <div class="reveal">
+    <div class="audience-tabs">
+      <button class="tab-btn active" onclick="showTab('ninos',this)">👦 Para niños</button>
+      <button class="tab-btn" onclick="showTab('docentes',this)">👩‍🏫 Para docentes</button>
+      <button class="tab-btn" onclick="showTab('familias',this)">👨‍👩‍👧 Para familias</button>
+    </div>
+    <div id="tab-ninos" class="tab-content active">
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Mayor motivación para aprender inglés</h4><p>El formato de juego transforma el aprendizaje en una experiencia divertida y significativa.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Mejora de la atención sostenida</h4><p>Las mecánicas de gamificación mantienen el foco de manera natural sin esfuerzo forzado.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Fortalecimiento de la autoestima</h4><p>Cada logro es celebrado, permitiendo que el niño visualice su propio progreso.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Reducción de la ansiedad al error</h4><p>La retroalimentación positiva e inmediata elimina el miedo a equivocarse.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Aprendizaje a su propio ritmo</h4><p>El sistema se adapta a cada niño sin presión de tiempo ni comparaciones.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Inclusión real en el aula</h4><p>El niño participa en igualdad de condiciones con sus compañeros usando la misma herramienta.</p></div></div>
+    </div>
+    <div id="tab-docentes" class="tab-content">
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Seguimiento individualizado del progreso</h4><p>Panel con métricas claras para identificar fortalezas y áreas de apoyo por estudiante.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Recurso de apoyo complementario</h4><p>Complementa las estrategias pedagógicas del aula con actividades interactivas fuera de clase.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Reducción de carga de adaptación curricular</h4><p>El videojuego ya incluye las adaptaciones necesarias para perfiles neurodiversos.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Facilidad de implementación</h4><p>No requiere instalación ni formación técnica especial. Funciona desde el navegador.</p></div></div>
+    </div>
+    <div id="tab-familias" class="tab-content">
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Visibilidad del progreso del hijo/a</h4><p>Acceso al panel de avances para acompañar el proceso educativo desde casa.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Reducción de la frustración familiar</h4><p>El niño llega más motivado y con menos resistencia a las actividades de estudio.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Herramienta de apoyo en casa</h4><p>Puede usarse en tablets, computadores o celulares desde el hogar.</p></div></div>
+      <div class="benefit-item"><div class="benefit-check">✓</div><div><h4>Sin costo adicional</h4><p>Plataforma gratuita, de bajo costo y sin necesidad de equipos especializados.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- RESPALDO -->
+<section id="respaldo" class="research-section">
+  <div class="section-tag reveal">Investigación</div>
+  <h2 class="section-title reveal">Respaldado por la ciencia</h2>
+  <p class="section-sub reveal">Basado en estudios de neuroeducación, gamificación y accesibilidad digital.</p>
+  <div class="science-grid reveal">
+    <div class="science-card">
+      <blockquote>"La gamificación favoreció el desarrollo de destrezas lectoras y aumentó la disposición hacia el aprendizaje, gracias a su carácter interactivo y motivador."</blockquote>
+      <cite>— Molina López (2021) · Estudio con estudiantes de segundo básica</cite>
+    </div>
+    <div class="science-card green">
+      <blockquote>"Los videojuegos serios representan una alternativa efectiva para apoyar procesos de aprendizaje en entornos inclusivos con niños con TDAH."</blockquote>
+      <cite>— García & Calleros (2021) · 7 videojuegos validados con alumnos y psicólogos</cite>
+    </div>
+    <div class="science-card orange">
+      <blockquote>"Los videojuegos educativos mejoran la atención sostenida, la motivación y el rendimiento cognitivo cuando se construyen con metodologías formales."</blockquote>
+      <cite>— García & Calleros (2021) · Revisión de literatura y validación con especialistas</cite>
+    </div>
+    <div class="science-card blue">
+      <blockquote>"La prevalencia mundial del TDAH es de 5.29% en niños, afectando su rendimiento académico y capacidad de concentración."</blockquote>
+      <cite>— OMS · World Mental Health Report (2020)</cite>
+    </div>
+  </div>
+  <div class="institution-bar reveal">
+    <div class="inst-item">
+      <span class="inst-emoji">🏛️</span>
+      <strong>Institución Universitaria Pascual Bravo</strong>
+      <span>Facultad de Ingeniería</span>
+    </div>
+    <div class="inst-item">
+      <span class="inst-emoji">👩‍💻</span>
+      <strong>Keisy Yasiry Valoyes Jiménez</strong>
+      <span>Tecnología en Desarrollo de Software</span>
+    </div>
+    <div class="inst-item">
+      <span class="inst-emoji">👨‍🏫</span>
+      <strong>Javier Alberto Saldarriaga Cano</strong>
+      <span>Asesor del proyecto</span>
+    </div>
+    <div class="inst-item">
+      <span class="inst-emoji">📅</span>
+      <strong>2026</strong>
+      <span>Año de desarrollo</span>
+    </div>
+  </div>
+</section>
+
+<!-- COMPATIBILIDAD -->
+<section id="compatibilidad" class="compatibility-section">
+  <div style="text-align:center">
+    <div class="section-tag reveal">Acceso</div>
+    <h2 class="section-title reveal">Funciona en cualquier dispositivo</h2>
+    <p class="section-sub reveal" style="margin:0 auto 48px">Web, móvil, tablet. Sin instalación ni costos ocultos.</p>
+  </div>
+  <div class="tech-grid reveal">
+    <div class="tech-card">
+      <div class="tech-card-icon">🌐</div>
+      <h4>Plataforma Web</h4>
+      <p>Acceso desde cualquier navegador moderno</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-card-icon">📱</div>
+      <h4>Multiplataforma</h4>
+      <p>PC, tablet, celular — sin instalación</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-card-icon">♿</div>
+      <h4>WCAG Compliant</h4>
+      <p>Accesibilidad garantizada por diseño</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-card-icon">💰</div>
+      <h4>Bajo costo</h4>
+      <p>Diseñado para entornos con recursos limitados</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-card-icon">🔒</div>
+      <h4>Seguro para niños</h4>
+      <p>Entorno protegido, sin publicidad ni riesgos</p>
+    </div>
+    <div class="tech-card">
+      <div class="tech-card-icon">🌿</div>
+      <h4>Ecológico</h4>
+      <p>Cero papel, alineado con los ODS</p>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section id="cta">
+  <div class="section-tag reveal" style="background:rgba(255,255,255,0.15);color:#fff;border:1.5px solid rgba(255,255,255,0.3)">¡Únete ahora!</div>
+  <h2 class="section-title reveal" style="font-size:clamp(1.8rem,4vw,2.8rem)">¿Listo para transformar el aprendizaje?</h2>
+  <p class="section-sub reveal">Déjanos tu correo y sé de los primeros en acceder al prototipo de EnglishQuest cuando esté disponible.</p>
+  <div class="cta-form reveal">
+    <input type="email" class="cta-input" placeholder="tu.correo@ejemplo.com" id="email-input"/>
+    <button class="btn-cta" onclick="handleCTA()">🎮 Quiero acceder</button>
+  </div>
+  <div class="cta-trust reveal">
+    <span class="cta-trust-item">✅ Sin costo</span>
+    <span class="cta-trust-item">🔒 Sin spam</span>
+    <span class="cta-trust-item">📧 Te avisamos cuando esté listo</span>
+    <span class="cta-trust-item">♿ 100% accesible</span>
+  </div>
+  <div id="cta-success" style="display:none;margin-top:24px;background:rgba(6,214,160,0.2);border:1.5px solid rgba(6,214,160,0.4);border-radius:var(--radius-sm);padding:16px 24px;color:#fff;font-weight:800;font-size:1rem;position:relative;z-index:1;">
+    🎉 ¡Genial! Te notificaremos cuando EnglishQuest esté disponible.
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="nav-logo" href="#">Aventura<span style="color:var(--c-secondary)"> en ingles</span> 🎮</a>
+      <p>Videojuego educativo inclusivo para niños con TDAH y dificultades de aprendizaje. Enseñanza del inglés mediante gamificación y accesibilidad universal.</p>
+    </div>
+    <div class="footer-links">
+      <h5>Secciones</h5>
+      <ul>
+        <li><a href="#problema">El problema</a></li>
+        <li><a href="#solucion">La solución</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#beneficios">Beneficios</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Proyecto</h5>
+      <ul>
+        <li><a href="#respaldo">Respaldo científico</a></li>
+        <li><a href="#compatibilidad">Compatibilidad</a></li>
+        <li><a href="#cta">Acceso anticipado</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h5>Institución</h5>
+      <ul>
+        <li><a href="#">Inst. Univ. Pascual Bravo</a></li>
+        <li><a href="#">Facultad de Ingeniería</a></li>
+        <li><a href="#">Tecnología en Desarrollo de Software</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 EnglishQuest · Keisy Yasiry Valoyes Jiménez · Todos los derechos reservados</span>
+    <div style="display:flex;gap:12px;align-items:center;flex-wrap:wrap">
+      <span class="wcag-small">♿ WCAG 2.1</span>
+      <span>Asesor: Javier Alberto Saldarriaga Cano</span>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

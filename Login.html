@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WordQuest - Login</title>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+  <div class="login-container">
+    <a href="landing_videojuego.html" class="back-button" title="Volver a la landing page">
+      <span>←</span>
+    </a>
+    <div class="background-overlay"></div>
+    
+    <div class="auth-card">
+      <!-- Logo -->
+      <div class="logo-section">
+        <div class="logo-text">
+          <span class="logo-english">Aventura</span><span class="logo-quest"> en ingles</span>
+          <span class="logo-icon">🎮</span>
+        </div>
+        <p class="logo-subtitle">Tu aventura educativa comienza aquí</p>
+      </div>
+
+      <!-- Toggle Botones -->
+      <div class="toggle-container">
+        <button class="toggle-btn active" data-form="login">Iniciar Sesión</button>
+        <button class="toggle-btn" data-form="register">Registrarse</button>
+        <div class="toggle-indicator"></div>
+      </div>
+
+      <!-- Formulario de Login -->
+      <form id="login-form" class="form-container active">
+        <div class="form-group">
+          <label for="login-email">Correo Electrónico</label>
+          <div class="input-wrapper">
+            <input type="email" id="login-email" name="email" placeholder="tu@correo.com" required>
+            <span class="input-icon">📧</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="login-password">Contraseña</label>
+          <div class="input-wrapper">
+            <input type="password" id="login-password" name="password" placeholder="••••••••" required>
+            <span class="input-icon">🔐</span>
+            <button type="button" class="toggle-password" onclick="togglePassword('login-password')">👁️</button>
+          </div>
+        </div>
+
+        <div class="remember-forgot">
+          <label class="remember-me">
+            <input type="checkbox" name="remember">
+            <span>Recuérdame</span>
+          </label>
+          <a href="#" class="forgot-password">¿Olvidaste tu contraseña?</a>
+        </div>
+
+        <button type="submit" class="btn-submit glow-button">
+          <span>🚀 Inicia tu aventura</span>
+        </button>
+
+        <div class="divider">O conecta con</div>
+
+        <div class="social-buttons">
+          <button type="button" class="social-btn google" title="Google">
+            <span>G</span>
+          </button>
+          <button type="button" class="social-btn facebook" title="Facebook">
+            <span>f</span>
+          </button>
+          <button type="button" class="social-btn apple" title="Apple">
+            <span>🍎</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Formulario de Registro -->
+      <form id="register-form" class="form-container">
+        <div class="form-group">
+          <label for="register-name">Nombre Completo</label>
+          <div class="input-wrapper">
+            <input type="text" id="register-name" name="name" placeholder="Tu nombre completo" required>
+            <span class="input-icon">👤</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="register-email">Correo Electrónico</label>
+          <div class="input-wrapper">
+            <input type="email" id="register-email" name="email" placeholder="tu@correo.com" required>
+            <span class="input-icon">📧</span>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="register-password">Contraseña</label>
+          <div class="input-wrapper">
+            <input type="password" id="register-password" name="password" placeholder="Mínimo 8 caracteres" required>
+            <span class="input-icon">🔐</span>
+            <button type="button" class="toggle-password" onclick="togglePassword('register-password')">👁️</button>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="register-confirm">Confirmar Contraseña</label>
+          <div class="input-wrapper">
+            <input type="password" id="register-confirm" name="confirm" placeholder="Confirma tu contraseña" required>
+            <span class="input-icon">✓</span>
+            <button type="button" class="toggle-password" onclick="togglePassword('register-confirm')">👁️</button>
+          </div>
+        </div>
+
+        <div class="form-group checkbox">
+          <label>
+            <input type="checkbox" name="age" required>
+            <span>Tengo al menos 6 años y cuento con permiso de mi tutor</span>
+          </label>
+          <label>
+            <input type="checkbox" name="terms" required>
+            <span>Acepto los <a href="#" class="link">términos y condiciones</a></span>
+          </label>
+        </div>
+
+        <button type="submit" class="btn-submit glow-button">
+          <span>✨ Crear mi cuenta</span>
+        </button>
+
+        <div class="divider">O regístrate con</div>
+
+        <div class="social-buttons">
+          <button type="button" class="social-btn google" title="Google">
+            <span>G</span>
+          </button>
+          <button type="button" class="social-btn facebook" title="Facebook">
+            <span>f</span>
+          </button>
+          <button type="button" class="social-btn apple" title="Apple">
+            <span>🍎</span>
+          </button>
+        </div>
+      </form>
+
+      <!-- Mensaje de Éxito -->
+      <div id="success-message" class="success-message">
+        <div class="success-content">
+          <span class="success-icon">✨</span>
+          <h3>¡Bienvenido a EnglishQuest!</h3>
+          <p id="success-text">Tu cuenta ha sido creada exitosamente.</p>
+          <a href="landing_videojuego.html" class="btn-success">Explorar el juego</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="Login.js"></script>
+</body>
+</html>
